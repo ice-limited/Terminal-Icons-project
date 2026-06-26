@@ -1,0 +1,4 @@
+[submodule "Terminal-Icons"]
+	path = Terminal-Icons
+	url = git@github.com:ice-limited/Terminal-Icons.git
+	branch = main
